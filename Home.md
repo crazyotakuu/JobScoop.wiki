@@ -1,4 +1,4 @@
 Welcome to the JobScoop wiki!
 
-
-`public static void main()`
+* 1st bullet
+* 2nd bullet
