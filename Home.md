@@ -1,25 +1,3 @@
-Welcome to the JobScoop wiki!
+"The sun dipped below the horizon, painting the sky in hues of orange and purple. A gentle breeze carried the scent of fresh rain, while the distant sound of waves crashing against the shore echoed in the quiet evening. Somewhere, a bird chirped softly, as if bidding farewell to the day. Life felt still, yet alive, in this fleeting moment of tranquility."
 
-* 1st bullet
-* 2nd bullet
-
-
-1. 1st point
-2. 2nd point
-
-
-> 1st something
-
-
-
-***
-
-
-I am abhinav
-
-
-
-
-***
-
-I am something
+"Amidst the bustling city streets, a lone musician played his violin under the soft glow of a streetlamp. The melody danced through the cold night air, weaving its way through the crowd. Some paused to listen, their hurried steps slowing as the music wrapped around them like a warm embrace. Coins clinked in his open case, but his eyes remained closed, lost in the world his strings created."
