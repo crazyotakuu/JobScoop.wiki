@@ -1,0 +1,13 @@
+# Features:
+
+## Signup 
+* User should be able to enter their name, email and password.
+* After entering details and clicking on signup button, user should be redirected to a page where they can submit company details.
+* In that page, User should submit a spreadsheet or excel which contains three columns: Name of company, Career site Link by applying filters, and Role name(example: software engineer new grad, etc.) 
+* Then, after submitting excel sheet, user should be taken to landing page which displays all the job links of companies which the user requested.
+
+## Login 
+* User should enter email and password.
+* After clicking on login button, redirect to landing page.
+* Forgot password link needs to be provided for updating password.
+
