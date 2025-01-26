@@ -25,3 +25,7 @@
 
 ## Logout
 * Logout user.
+
+## ER Diagram
+![image](https://github.com/user-attachments/assets/82edb7ab-eafd-4d85-81ee-dc8310388730)
+
