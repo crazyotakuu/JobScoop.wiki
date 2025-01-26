@@ -11,3 +11,17 @@
 * After clicking on login button, redirect to landing page.
 * Forgot password link needs to be provided for updating password.
 
+## Landing 
+* Landing page should display a list of company names as dropdown lists.
+* Should have a refresh button which fetches the updated list of jobs for every company.
+* Refresh button should be disabled for like 15 min or something for traffic prevention.
+
+## User Info Updation 
+* User should be able to update name and email.
+* User should be able to update company details (example: additional career page links, companies, delete existing etc.)
+
+## Application Tracker
+* Should keep a track of company name, career link, role name and add it to list.
+
+## Logout
+* Logout user.
