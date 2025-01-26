@@ -21,7 +21,7 @@
 * User should be able to update company details (example: additional career page links, companies, delete existing etc.)
 
 ## Application Tracker
-* Should keep a track of company name, career link, role name and add it to list.
+* Should keep a track of company name, role name, date applied and application status and add it to list.
 
 ## Logout
-* Logout user.
+* Logout user.
