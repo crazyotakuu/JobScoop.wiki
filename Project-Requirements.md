@@ -24,7 +24,7 @@
 * User should be able to update company details (example: additional career page links, companies, roles, delete existing etc.)
 * User can specifically toggle subscription alerts on/off to a specific job either at company or role level.
 
-##Trending
+## Trending
 * Shows the latest trends of the company/role subscriptions on the JoobScoop based on time filters.
 
 ## Application Tracker
