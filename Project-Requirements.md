@@ -3,8 +3,8 @@
 ## Signup 
 * User should be able to enter their name, email and password.
 * After entering details and clicking on signup button, user should be redirected to a page where they can submit company details.
-* In that page, User should submit a spreadsheet or excel which contains three columns: Name of company, Career site Link by applying filters, and Role name(example: software engineer new grad, etc.) 
-* Then, after submitting excel sheet, user should be taken to landing page which displays all the job links of companies which the user requested.
+* User is provided an optional view to list all the companies and roles he want to subscribe upon new account creation. If user opts to skip this process directly redirect to the landing page with an appropriate message
+* If User provided the details then the user should be taken to landing page which displays all the job links of companies which the user subscribed.
 
 ## Login 
 * User should enter email and password.
@@ -16,9 +16,16 @@
 * Should have a refresh button which fetches the updated list of jobs for every company.
 * Refresh button should be disabled for like 15 min or something for traffic prevention.
 
-## User Info Updation 
-* User should be able to update name and email.
-* User should be able to update company details (example: additional career page links, companies, delete existing etc.)
+## Profile 
+* User should be able to update their profile (such as Username, password, experiences etc..).
+
+##JOB CRUD
+* User should be able to create or delete company/roles they want to subscribe
+* User should be able to update company details (example: additional career page links, companies, roles, delete existing etc.)
+* User can specifically toggle subscription alerts on/off to a specific job either at company or role level.
+
+##Trending
+* Shows the latest trends of the company/role subscriptions on the JoobScoop based on time filters.
 
 ## Application Tracker
 * Should keep a track of company name, role name, date applied and application status and add it to list.
