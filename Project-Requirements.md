@@ -19,7 +19,7 @@
 ## Profile 
 * User should be able to update their profile (such as Username, password, experiences etc..).
 
-##JOB CRUD
+## JOB CRUD
 * User should be able to create or delete company/roles they want to subscribe
 * User should be able to update company details (example: additional career page links, companies, roles, delete existing etc.)
 * User can specifically toggle subscription alerts on/off to a specific job either at company or role level.
