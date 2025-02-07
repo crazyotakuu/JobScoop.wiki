@@ -25,7 +25,7 @@
 * User can specifically toggle subscription alerts on/off to a specific job either at company or role level.
 
 ## Trending
-* Shows the latest trends of the company/role subscriptions on the JoobScoop based on time filters.
+* Shows the latest trends of the company/role subscriptions on the JobScoop based on time filters.
 
 ## Application Tracker
 * Should keep a track of company name, role name, date applied and application status and add it to list.
