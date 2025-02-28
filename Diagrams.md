@@ -1,3 +1,2 @@
 # ER Diagram
-![image](https://github.com/user-attachments/assets/d37c3a80-c5e9-423b-83f6-698f4e918f22)
-
+![image](https://github.com/user-attachments/assets/c607e46b-b89c-458d-b8df-ad3bac877f7e)
